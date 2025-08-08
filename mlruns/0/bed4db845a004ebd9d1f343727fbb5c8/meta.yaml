@@ -1,0 +1,15 @@
+artifact_uri: file:///D:/MLopsNosqlproject/mlruns/0/bed4db845a004ebd9d1f343727fbb5c8/artifacts
+end_time: 1753434693937
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: bed4db845a004ebd9d1f343727fbb5c8
+run_name: dapper-pig-260
+run_uuid: bed4db845a004ebd9d1f343727fbb5c8
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1753434690542
+status: 3
+tags: []
+user_id: Expert

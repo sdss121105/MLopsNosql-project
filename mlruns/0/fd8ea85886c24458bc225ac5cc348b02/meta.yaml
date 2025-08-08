@@ -1,0 +1,15 @@
+artifact_uri: file:///D:/MLopsNosqlproject/mlruns/0/fd8ea85886c24458bc225ac5cc348b02/artifacts
+end_time: 1753434674791
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: fd8ea85886c24458bc225ac5cc348b02
+run_name: judicious-bass-771
+run_uuid: fd8ea85886c24458bc225ac5cc348b02
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1753434670489
+status: 3
+tags: []
+user_id: Expert

@@ -1,0 +1,15 @@
+artifact_uri: file:///D:/MLopsNosqlproject/mlruns/0/a4b4e8b68f824668a3114f50a7af66fd/artifacts
+end_time: 1753424937401
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: a4b4e8b68f824668a3114f50a7af66fd
+run_name: funny-zebra-886
+run_uuid: a4b4e8b68f824668a3114f50a7af66fd
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1753424932852
+status: 3
+tags: []
+user_id: Expert

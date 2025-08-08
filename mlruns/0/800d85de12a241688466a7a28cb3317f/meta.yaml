@@ -1,0 +1,15 @@
+artifact_uri: file:///D:/MLopsNosqlproject/mlruns/0/800d85de12a241688466a7a28cb3317f/artifacts
+end_time: 1753424428751
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 800d85de12a241688466a7a28cb3317f
+run_name: unleashed-sponge-950
+run_uuid: 800d85de12a241688466a7a28cb3317f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1753424423556
+status: 3
+tags: []
+user_id: Expert

@@ -1,0 +1,15 @@
+artifact_uri: file:///D:/MLopsNosqlproject/mlruns/0/2ffc18212c1547f78f76250b12c3205c/artifacts
+end_time: 1753434797655
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 2ffc18212c1547f78f76250b12c3205c
+run_name: fortunate-fly-429
+run_uuid: 2ffc18212c1547f78f76250b12c3205c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1753434793690
+status: 3
+tags: []
+user_id: Expert

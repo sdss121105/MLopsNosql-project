@@ -1,0 +1,15 @@
+artifact_uri: file:///D:/MLopsNosqlproject/mlruns/0/849619b8019a4dcd96f0c044f130ed15/artifacts
+end_time: 1753434797126
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 849619b8019a4dcd96f0c044f130ed15
+run_name: adaptable-toad-888
+run_uuid: 849619b8019a4dcd96f0c044f130ed15
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1753434793083
+status: 3
+tags: []
+user_id: Expert
